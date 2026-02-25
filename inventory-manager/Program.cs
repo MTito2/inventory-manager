@@ -68,7 +68,6 @@ namespace InventoryManager
                         Console.WriteLine("Produto deletado com sucesso.");
                         Console.WriteLine("=============================================");
 
-
                         break;
 
                     case Options.Update:
@@ -145,7 +144,7 @@ namespace InventoryManager
                 {   
                     if (product.name != productName)
                     {
-                    product.name = productName;
+                        product.name = productName;
                     }
 
                     if (product.price != productPrice)
